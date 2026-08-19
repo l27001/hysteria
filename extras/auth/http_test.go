@@ -16,7 +16,7 @@ func TestHTTPAuthenticator(t *testing.T) {
 	assert.NoError(t, err)
 	defer cmd.Process.Kill()
 
-	time.Sleep(1 * time.Second) // Wait for the server to start
+	time.Sleep(3 * time.Second) // Wait for the server to start
 
 	auth := NewHTTPAuthenticator("http://127.0.0.1:5000/auth", false)
 
